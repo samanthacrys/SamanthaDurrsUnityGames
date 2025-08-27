@@ -1,0 +1,29 @@
+﻿<Properties StartupConfiguration="{4B2529C5-06C8-50C3-188A-ADF15C31D549}|">
+  <MonoDevelop.Ide.Workbench ActiveDocument="Assets/Game/Scripts/MoveDog.cs">
+    <Files>
+      <File FileName="Assets/Game/Scripts/MoveDog.cs" Line="60" Column="15" />
+      <File FileName="../../../../Desktop/GameofLife/Assets/NewBehaviourScript.cs" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="CatchtheCat" expanded="True">
+            <Node name="Assets" expanded="True" selected="True">
+              <Node name="Game" expanded="True">
+                <Node name="Scripts" expanded="True" />
+              </Node>
+              <Node name="TextMesh Pro" expanded="True" />
+            </Node>
+          </Node>
+        </State>
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.ItemProperties.Assembly-CSharp PreferredExecutionTarget="ef44efa8-9390-437c-a72f-c899ebb72dea" />
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MultiItemStartupConfigurations />
+</Properties>

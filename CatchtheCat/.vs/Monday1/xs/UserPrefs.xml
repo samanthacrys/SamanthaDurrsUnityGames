@@ -1,0 +1,36 @@
+﻿<Properties StartupConfiguration="{0ABB45B6-7924-9A37-6FAF-AFDCC9D3E4A7}|">
+  <MonoDevelop.Ide.Workbench ActiveDocument="Assets/Game/Controls/SoundEffects/SoundEffects.cs">
+    <Files>
+      <File FileName="Assets/Game/Scripts/MenuDialog.cs" Line="14" Column="1" />
+      <File FileName="Assets/Game/Scripts/MoveDog.cs" Line="25" Column="1" />
+      <File FileName="Assets/Game/Scripts/SoundEffects.cs" Line="30" Column="22" />
+      <File FileName="Assets/Game/Scripts/SoundVolumeDialog.cs" Line="24" Column="1" />
+      <File FileName="Assets/Game/Scripts/MoveCat.cs" Line="80" Column="1" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="Monday1" expanded="True">
+            <Node name="Assets" expanded="True">
+              <Node name="Game" expanded="True">
+                <Node name="Controls" expanded="True">
+                  <Node name="SoundEffects" expanded="True">
+                    <Node name="SoundEffects.cs" selected="True" />
+                  </Node>
+                </Node>
+                <Node name="Scripts" expanded="True" />
+              </Node>
+            </Node>
+          </Node>
+        </State>
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.ItemProperties.Assembly-CSharp PreferredExecutionTarget="fd64624c-0e84-477e-9a39-915113db274f" />
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MultiItemStartupConfigurations />
+</Properties>
